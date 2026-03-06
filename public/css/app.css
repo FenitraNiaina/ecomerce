@@ -1,0 +1,104 @@
+.logo{
+    width: 100px;
+}
+.navbar{
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.search-box{
+    width: 350px;
+}
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -1px;
+    font-size: 10px;
+    border-radius: 10px;
+}
+.nav-link{
+    font-weight: 500;
+}
+
+@media (max-width: 991px) {
+    .search-box{
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+.btn-primary {
+    color: #fff;
+    border-color: #0062cc;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+.btn-primary:hover {
+    color: #fff;
+    border-color: #0062cc;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+
+
+
+
+
+.nav-link {
+    position: relative;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #007bff !important;
+}
+
+.active-menu {
+    color: #007bff !important;
+    font-weight: 600;
+}
+
+.active-menu::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #007bff, #6610f2);
+    border-radius: 10px;
+}
+
+
+.google-btn{
+    width:100%;
+    height:42px;
+    background:#fff;
+    border-radius:5px;
+    border:1px solid #dadce0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    transition:0.2s;
+}
+
+.google-btn:hover{
+    background:#f7f7f7;
+}
+
+.google-icon{
+    width:18px;
+    margin-right:10px;
+}
+
+.btn-text{
+    color:#3c4043;
+    font-size:14px;
+    font-family:Arial, sans-serif;
+}
+
+.secure-text{
+    margin-top:12px;
+    font-size:12px;
+    color:#6c757d;
+    text-align:center;
+}
+

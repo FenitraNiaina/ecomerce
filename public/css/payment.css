@@ -1,0 +1,67 @@
+.payment-container {
+    margin: 80px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.payment-container h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.payment-summary p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.payment-summary h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.payment-summary h3 span {
+    font-weight: bold;
+    color: #28a745;
+}
+
+.stripe-btn {
+    padding: 14px 30px;
+    background: linear-gradient(90deg, #007bff, #6610f2);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.stripe-btn:hover {
+    background: linear-gradient(90deg, #007bff, #210949);
+}
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.order-table th, .order-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.order-table th {
+    background: linear-gradient(90deg, #007bff, #6610f2);
+    color: white;
+    font-weight: 600;
+}
+
+.order-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
